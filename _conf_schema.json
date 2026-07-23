@@ -1,0 +1,12 @@
+{
+  "codeforces_api_base": {
+    "description": "Codeforces API 地址",
+    "type": "string",
+    "default": "https://codeforces.com/api"
+  },
+  "default_daily_count": {
+    "description": "新用户默认每日题量",
+    "type": "int",
+    "default": 3
+  }
+}

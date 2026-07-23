@@ -1,0 +1,9 @@
+name: astrbot_plugin_acm
+display_name: ACM 学习助手
+desc: 面向 ACM 用户的 Codeforces 学习画像与每日题目推荐助手。
+version: 0.1.0
+author: community
+repo: https://github.com/LeAf146/astrbot-acm-assistant
+support_platforms:
+  - qq_official
+astrbot_version: ">=4.26.7"
