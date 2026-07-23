@@ -4,6 +4,8 @@
 
 插件会让每个用户绑定自己的 Codeforces 账号，根据历史提交记录和 Codeforces rating 自动分析学习水平、薄弱题型、题型通过率以及做题困难程度，然后每天推荐适合的题目。
 
+纯 vibe 无 coding，一切解释权归豆包所有。
+
 ## 功能
 
 - 每个用户独立绑定 Codeforces handle。
